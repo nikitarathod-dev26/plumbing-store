@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Swami Samarth Plumbing & Sanitaryware | Wholesale & Retail</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <span>📍 Main Road, Georai, Maharashtra | ⏰ Open: 9:00 AM - 8:30 PM</span>
+        <span>📞 Call / WhatsApp: +91 98765 43210</span>
+    </div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="logo">💧 SWAMI SAMARTH <span>PLUMBING & SANITARY</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#products">Products</a>
+            <a href="#brands">Brands</a>
+            <a href="#quotation">Get Quote</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner Slider Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">AUTHORIZED WHOLESALE & RETAIL DEALER</span>
+            <h1>Complete Plumbing, Pipes & Luxury Bathroom Solutions</h1>
+            <p>Building your dream home or commercial project? Get 100% genuine pipes, water tanks, pumps, and designer sanitaryware at unbeatable wholesale prices.</p>
+            <div class="hero-buttons">
+                <a href="#quotation" class="btn-primary">📋 Send Material List (WhatsApp)</a>
+                <a href="#products" class="btn-secondary">Explore Products ↓</a>
+            </div>
+        </div>
+
+        <!-- Slider Navigation Dots -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Key Highlights / Stats Bar -->
+    <section class="stats-bar">
+        <div class="stat-item">
+            <h2>15+</h2>
+            <p>Years of Trust</p>
+        </div>
+        <div class="stat-item">
+            <h2>5,000+</h2>
+            <p>Happy Customers</p>
+        </div>
+        <div class="stat-item">
+            <h2>20+</h2>
+            <p>Top National Brands</p>
+        </div>
+        <div class="stat-item">
+            <h2>100%</h2>
+            <p>Genuine Products</p>
+        </div>
+    </section>
+
+    <!-- About Us Section (5th Image) -->
+    <section id="about" class="section">
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="/about.avif" alt="Modern Double Vanity Showroom">
+            </div>
+            <div class="about-text">
+                <span class="sub-heading">WHY CHOOSE US</span>
+                <h2>Your One-Stop Destination for All Plumbing & Hardware Needs</h2>
+                <p>We supply high-grade plumbing materials for residential homes, apartments, agricultural pipelines, and commercial contractors. Whether you need a single tap or complete building material, we guarantee the best rates and prompt delivery.</p>
+                <ul class="about-list">
+                    <li>✔ Wholesale rates for builders, plumbers & contractors</li>
+                    <li>✔ Wide range of CPVC, UPVC, SWR, and PVC pipes</li>
+                    <li>✔ Modern designer faucets, showers & sanitaryware</li>
+                    <li>✔ Fast site delivery available for bulk orders</li>
+                </ul>
+                <a href="#contact" class="btn-primary">Visit Our Showroom</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalogue Section -->
+    <section id="products" class="section bg-light">
+        <div class="section-header">
+            <span class="sub-heading">OUR CATALOGUE</span>
+            <h2>Premium Product Categories</h2>
+            <p>Click "Inquire Rate" on any product to add it directly to your WhatsApp quote list.</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterProducts('all', this)">All Products</button>
+            <button class="filter-btn" onclick="filterProducts('pipes', this)">Pipes & Fittings</button>
+            <button class="filter-btn" onclick="filterProducts('bathroom', this)">Bathroom & Taps</button>
+            <button class="filter-btn" onclick="filterProducts('tanks', this)">Tanks & Pumps</button>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="products-grid">
+            <!-- Product 1 (6th Image) -->
+            <div class="product-card" data-category="pipes">
+                <div class="img-container">
+                    <img src="/pipes.jpg" alt="PVC, UPVC and CPVC Pipes">
+                </div>
+                <div class="card-body">
+                    <h3>PVC, UPVC & CPVC Pipes</h3>
+                    <p>Heavy-duty plumbing pipes, elbows, tees, and agricultural fittings in all sizes.</p>
+                    <button class="quote-link" onclick="selectProduct('PVC, UPVC & CPVC Pipes')">Inquire Rate →</button>
+                </div>
+            </div>
+
+            <!-- Product 2 (10th Image) -->
+            <div class="product-card" data-category="bathroom">
+                <div class="img-container">
+                    <img src="/taps.avif" alt="Designer Taps and Hand Showers">
+                </div>
+                <div class="card-body">
+                    <h3>Designer Taps & Showers</h3>
+                    <p>Modern chrome-finish faucets, rain showers, wall mixers, and bathroom accessories.</p>
+                    <button class="quote-link" onclick="selectProduct('Designer Taps & Showers')">Inquire Rate →</button>
+                </div>
+            </div>
+
+            <!-- Product 3 (9th Image) -->
+            <div class="product-card" data-category="tanks">
+                <div class="img-container">
+                    <img src="/tank.jpg" alt="Overhead Water Storage Tank">
+                </div>
+                <div class="card-body">
+                    <h3>Water Storage Tanks</h3>
+                    <p>3-Layer & 5-Layer UV-stabilized overhead and underground tanks (500L to 5000L).</p>
+                    <button class="quote-link" onclick="selectProduct('Water Storage Tanks')">Inquire Rate →</button>
+                </div>
+            </div>
+
+            <!-- Product 4 (7th Image) -->
+            <div class="product-card" data-category="tanks">
+                <div class="img-container">
+                    <img src="/pump.avif" alt="Industrial Pumps and Piping Systems">
+                </div>
+                <div class="card-body">
+                    <h3>Motors & Submersible Pumps</h3>
+                    <p>High-efficiency domestic pressure pumps, openwell, and borewell submersible motors.</p>
+                    <button class="quote-link" onclick="selectProduct('Motors & Submersible Pumps')">Inquire Rate →</button>
+                </div>
+            </div>
+
+            <!-- Product 5 (8th Image) -->
+            <div class="product-card" data-category="bathroom">
+                <div class="img-container">
+                    <img src="/sunitary.avif" alt="Designer Wash Basin and Sanitaryware">
+                </div>
+                <div class="card-body">
+                    <h3>Premium Sanitaryware</h3>
+                    <p>Designer wash basins, western commodes, flush tanks, and kitchen sinks.</p>
+                    <button class="quote-link" onclick="selectProduct('Premium Sanitaryware')">Inquire Rate →</button>
+                </div>
+            </div>
+
+            <!-- Product 6 (4th Image) -->
+            <div class="product-card" data-category="pipes">
+                <div class="img-container">
+                    <img src="/tools.jpg" alt="Heavy Duty Pipe Elbows and Fittings">
+                </div>
+                <div class="card-body">
+                    <h3>Valves, Solvents & Hardware</h3>
+                    <p>Brass ball valves, gate valves, UPVC/CPVC solvent cements, and heavy-duty pipe fittings.</p>
+                    <button class="quote-link" onclick="selectProduct('Valves, Solvents & Hardware')">Inquire Rate →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Brands Section -->
+    <section id="brands" class="section">
+        <div class="section-header">
+            <span class="sub-heading">TRUSTED PARTNERS</span>
+            <h2>Top Brands Available At Our Store</h2>
+        </div>
+        <div class="brands-grid">
+            <div class="brand-box">ASTRAL PIPES</div>
+            <div class="brand-box">FINOLEX</div>
+            <div class="brand-box">SUPREME</div>
+            <div class="brand-box">JAQUAR</div>
+            <div class="brand-box">PARRYWARE</div>
+            <div class="brand-box">SINTEX</div>
+            <div class="brand-box">CROMPTON</div>
+            <div class="brand-box">PRINCE PIPES</div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Quotation Form Section -->
+    <section id="quotation" class="section quote-section">
+        <div class="quote-container">
+            <div class="quote-info">
+                <h2>Get Instant Wholesale Quotation on WhatsApp!</h2>
+                <p>No need to wait in line. Simply enter your name and list of plumbing items, and our team will reply with the best prices.</p>
+                <p><strong>📞 Direct Helpline:</strong> +91 98765 43210</p>
+                <p><strong>🚚 Bulk Delivery:</strong> Available across the city & nearby villages</p>
+            </div>
+
+            <div class="quote-form">
+                <h3>📋 Send Material Requirement</h3>
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="custName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label>Mobile Number *</label>
+                    <input type="tel" id="custPhone" placeholder="Enter your 10-digit mobile number" required>
+                </div>
+                <div class="form-group">
+                    <label>Customer Type</label>
+                    <select id="custType">
+                        <option value="Homeowner (Retail)">Homeowner (Retail)</option>
+                        <option value="Plumber / Contractor (Wholesale)">Plumber / Contractor (Wholesale)</option>
+                        <option value="Builder / Commercial Project">Builder / Commercial Project</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Required Material List *</label>
+                    <textarea id="custItems" rows="4" placeholder="Example: 10 CPVC Pipes (1 inch), 1 Sintex 1000L Tank..." required></textarea>
+                </div>
+                <button class="btn-whatsapp-full" onclick="sendToWhatsApp()">📱 Send List on WhatsApp Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="section">
+        <div class="section-header">
+            <span class="sub-heading">LOCATE US</span>
+            <h2>Visit Our Store Today</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-details">
+                <h3>Swami Samarth Plumbing & Sanitaryware</h3>
+                <p>📍 <strong>Address:</strong> Main Road, Georai, Dist. Beed, Maharashtra - 431127</p>
+                <p>📞 <strong>Phone:</strong> +91 98765 43210</p>
+                <p>🕒 <strong>Business Hours:</strong> Monday – Sunday: 9:00 AM to 8:30 PM</p>
+            </div>
+            <div class="map-box">
+                <iframe src="https://google.com" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Swami Samarth Plumbing & Sanitaryware. All Rights Reserved.</p>
+        <p class="credit">Website Designed & Developed by Nikita</p>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImg">
+        <div id="modalCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
