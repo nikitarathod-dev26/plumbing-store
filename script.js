@@ -1,9 +1,9 @@
 
 // 1. Hero Banner Automatic & Manual Image Slider (1st, 2nd, and 3rd images)
 const bannerList = [
-    "/banner4.jpg",
-    "/banner2.jpg",
-    "/banner3.jpg"
+    "banner4.jpg",
+    "banner2.jpg",
+    "banner3.jpg"
 ];
 
 let slideIndex = 0;
